@@ -1,0 +1,105 @@
+body {
+    background-color: papayawhip;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-wrapper {
+    background-color: hsl(0, 0%, 100%);
+    max-width: 800px;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 100%;
+    margin: 0 auto;
+
+}
+.content-col {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-body {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 15px;
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.product-body  h1 {
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    font-size: 20px;
+}
+
+.product-body  h2 {
+    font-family: 'Fraunces', serif;
+    font-size: 46px;
+    font-weight: bold;
+   
+}
+
+
+.prices {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.price {
+    font-size: 48px;
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    color: hsl(158, 36%, 37%);    
+}
+
+.old-price {
+    font-size: 18px;
+    text-decoration: line-through;
+}
+
+.button {
+    background-color: hsl(158, 36%, 37%);
+    color: white;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+    border-radius: 10px;
+    border: hsl(158, 36%, 37%);
+    font-size: 18px;
+    padding: 15px;
+    width: 90%;
+}
+
+.icon-cart {
+    padding-right: 10px;
+}
+
+.mobile-img {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .desktop-img {
+    display: none;
+  }
+
+  .mobile-img {
+    display: block;
+  }
+  
+}
+
+footer {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 20px;
+}
